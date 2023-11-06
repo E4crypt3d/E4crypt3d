@@ -1,4 +1,4 @@
-## <div align="center">I'm E4crypt3d, student, fullstack Web Development and Web Scraper 👨‍💻 🚀</div>  
+## <div align="center">I am E4crypt3d, a dedicated student and aspiring Fullstack Web Developer with a passion for Web Scraping. 👨‍💻 🚀</div>  
   
 
 - 🔭 I’m currently working/focusing on `Django`, `Django Rest Framework`, `Django Channels`, `WEB Scraping` and `React`.
