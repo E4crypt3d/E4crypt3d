@@ -6,7 +6,7 @@
 
   <h3>I build web apps, desktop tools, and more scrapers than I'd like to admit.</h3>
 
-  <p>Python is where I'm fastest. Rust is what I reach for when something has to be fast or talk to Windows. TypeScript shows up whenever there's an interface to build. Past that, I'll use whatever the job actually calls for.</p>
+  <p>Python pays the bills. Rust is for the parts that need to be fast or need to talk to Windows. TypeScript comes out when there's an interface to build.</p>
 
   <p>
     <img src="https://img.shields.io/badge/Public_Repos-39-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Public repos" />
@@ -20,15 +20,15 @@
 
 ## About
 
-Most of what I build starts as something that annoyed me. A Windows tuning tool, because the ones I found wanted a lot of trust for very little control. A scraper, because doing the same thing by hand every week was miserable. Sometimes the answer is a Django app. Sometimes it's Rust and Tauri. Occasionally it's a script I'll never open again.
+Most of what I build starts with something that annoyed me. The Windows tuning tools exist because the alternatives wanted a lot of trust and gave back very little control. The scrapers exist because repeating the same task by hand every week was miserable, and the sites not wanting it done made the problem worth solving properly.
 
-The work mostly lands in a few places:
+So it usually lands in one of three places:
 
-- Web backends. Django usually, with Channels or Celery once things need to be real-time or scheduled. Some Flask, some Fastify when Node is the better fit.
-- Windows desktop apps in Rust and Tauri, often touching Raw Input, ViGEmBus, or other parts of the OS that were never meant to be scripted.
-- Scrapers and data pipelines that have to keep working on sites actively trying to stop them.
+- Web backends, usually Django, with Channels or Celery once something needs to be live or scheduled
+- Windows desktop apps in Rust and Tauri, often down where Raw Input and ViGEmBus live
+- Scrapers and data pipelines that have to keep working on sites trying to stop them
 
-Lately I've been spending time on async Rust and agent tooling, mostly because both are hard in ways I find interesting.
+Lately it's mostly async Rust and agent tooling, two things that are hard in the way I find interesting. That's usually the whole reason.
 
 Tabs over spaces.
 
@@ -135,7 +135,7 @@ Tabs over spaces.
 
 ## Say hello
 
-If something here saved you time, a star goes a long way. If it broke, open an issue and I'll take a look. If you want to build on it, fork it and go.
+If something here saved you an afternoon, a star helps. If it broke, open an issue and I'll fix it. If you want to build on it, fork it and go.
 
 No newsletter, I promise.
 
