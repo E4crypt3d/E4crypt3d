@@ -40,7 +40,7 @@
   <br/>
 
   <a href="https://github.com/E4crypt3d/oh-my-qwen"><img src="https://github-readme-stats.vercel.app/api/pin/?username=E4crypt3d&repo=oh-my-qwen&theme=tokyonight&hide_border=true" width="48%" alt="oh-my-qwen" /></a>
-  <a href="https://github.com/E4crypt3d/ezextract"><img src="https://github-readme-stats.vercel.app/api/pin/?username=E4crypt3d&repo=ezextract&theme=tokyonight&hide_border=true" width="48%" alt="ezextract" /></a>
+  <a href="https://github.com/E4crypt3d/deepseek-price-clock"><img src="https://github-readme-stats.vercel.app/api/pin/?username=E4crypt3d&repo=deepseek-price-clock&theme=tokyonight&hide_border=true" width="48%" alt="deepseek-price-clock" /></a>
 
   <br/>
 
