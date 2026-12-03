@@ -34,18 +34,18 @@
 
 <div align="center">
 
-  <a href="https://github.com/E4crypt3d/OptiX"><img src="https://github-readme-stats.vercel.app/api/pin/?username=E4crypt3d&repo=OptiX&theme=tokyonight&hide_border=true" width="48%" alt="OptiX" /></a>
-  <a href="https://github.com/E4crypt3d/KeyboardSplitterNext"><img src="https://github-readme-stats.vercel.app/api/pin/?username=E4crypt3d&repo=KeyboardSplitterNext&theme=tokyonight&hide_border=true" width="48%" alt="KeyboardSplitterNext" /></a>
+  <a href="https://github.com/E4crypt3d/OptiX"><img src="./assets/cards/optix.svg" width="48%" alt="OptiX" /></a>
+  <a href="https://github.com/E4crypt3d/KeyboardSplitterNext"><img src="./assets/cards/keyboardsplitternext.svg" width="48%" alt="KeyboardSplitterNext" /></a>
 
   <br/>
 
-  <a href="https://github.com/E4crypt3d/oh-my-qwen"><img src="https://github-readme-stats.vercel.app/api/pin/?username=E4crypt3d&repo=oh-my-qwen&theme=tokyonight&hide_border=true" width="48%" alt="oh-my-qwen" /></a>
-  <a href="https://github.com/E4crypt3d/deepseek-price-clock"><img src="https://github-readme-stats.vercel.app/api/pin/?username=E4crypt3d&repo=deepseek-price-clock&theme=tokyonight&hide_border=true" width="48%" alt="deepseek-price-clock" /></a>
+  <a href="https://github.com/E4crypt3d/oh-my-qwen"><img src="./assets/cards/oh-my-qwen.svg" width="48%" alt="oh-my-qwen" /></a>
+  <a href="https://github.com/E4crypt3d/deepseek-price-clock"><img src="./assets/cards/deepseek-price-clock.svg" width="48%" alt="deepseek-price-clock" /></a>
 
   <br/>
 
-  <a href="https://github.com/E4crypt3d/ScrapeMyst"><img src="https://github-readme-stats.vercel.app/api/pin/?username=E4crypt3d&repo=ScrapeMyst&theme=tokyonight&hide_border=true" width="48%" alt="ScrapeMyst" /></a>
-  <a href="https://github.com/E4crypt3d/ChatME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=E4crypt3d&repo=ChatME&theme=tokyonight&hide_border=true" width="48%" alt="ChatME" /></a>
+  <a href="https://github.com/E4crypt3d/ScrapeMyst"><img src="./assets/cards/scrapemyst.svg" width="48%" alt="ScrapeMyst" /></a>
+  <a href="https://github.com/E4crypt3d/ChatME"><img src="./assets/cards/chatme.svg" width="48%" alt="ChatME" /></a>
 
   <br/><br/>
 
