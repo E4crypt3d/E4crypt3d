@@ -9,8 +9,8 @@
   <p>Python is where I'm fastest. Rust is what I reach for when something has to be fast or talk to Windows. TypeScript shows up whenever there's an interface to build. Past that, I'll use whatever the job actually calls for.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/Public_Repos-36-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Public repos" />
-    <img src="https://img.shields.io/badge/Stars-198-22D3EE?style=for-the-badge&logo=star&logoColor=white" alt="Stars" />
+    <img src="https://img.shields.io/badge/Public_Repos-39-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Public repos" />
+    <img src="https://img.shields.io/badge/Stars-214-22D3EE?style=for-the-badge&logo=star&logoColor=white" alt="Stars" />
     <img src="https://img.shields.io/badge/Since-2020-8B5CF6?style=for-the-badge&logo=calendar&logoColor=white" alt="Since 2020" />
   </p>
 
